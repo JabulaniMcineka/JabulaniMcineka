@@ -16,22 +16,7 @@ AWS Certified Data Engineer based in South Africa(Durban), building scalable dat
 ## Tech Stack
 
 **Languages**
-`Python` `SQL` `Linux`
-
-**Data Engineering**
-`ETL Pipelines` `Star Schema` `SCD Type 2` `Data Warehousing`
-
-**Cloud & Platforms**
-`AWS S3` `AWS Lambda` `AWS Glue` `AWS RDS` `IAM` `SQLite` `Apache Airflow (learning)`
-
-
-
-## Currently Learning
-
-- Data Engineering Fundamentals
-- Python — 100 Days of Code
-- Data Warehouse Design (Kimball methodology)
-- Apache Airflow
+`Python` `SQL` 
 
 ---
 

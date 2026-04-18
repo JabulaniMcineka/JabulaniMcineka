@@ -1,6 +1,6 @@
 # Hi, I'm Jabulani Mcineka 👋
 
-AWS Certified Data Engineer based in South Africa(Durban), building scalable data pipelines and cloud-based data solutions at the Africa Health Research Institute (AHRI).
+AWS Certified Data Engineer based in South Africa, building scalable data pipelines and cloud-based data solutions.
 
 ---
 
@@ -10,14 +10,6 @@ AWS Certified Data Engineer based in South Africa(Durban), building scalable dat
 - Build cloud-based data solutions on AWS (S3, Lambda, Glue, RDS)
 - Model data using dimensional modelling and SCD Type 2
 - Develop systems that transform raw data into reliable, analysis-ready datasets
-
----
-
-## Tech Stack
-
-**Languages**
-`Python` `SQL` 
-
 ---
 
 ## Connect
